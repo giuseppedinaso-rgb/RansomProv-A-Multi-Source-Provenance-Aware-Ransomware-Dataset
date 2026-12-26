@@ -11,6 +11,8 @@ Two versions are released from the same master file:
 | `events_observed.{json,csv}` | country and sector **only when reported by at least one source for that event**; every inferred value is null |
 | `events_enriched.{json,csv}` | all values, including inferences; the `*_src` columns state where each value comes from |
 
+Zenodo: [10.5281/zenodo.25655527](https://doi.org/10.5281/zenodo.25655527) (DOI of all versions).
+
 `precision_by_src.json` gives the measured precision of every inference rule. `release_summary.json` gives the counts below.
 
 ## Summary
@@ -45,12 +47,10 @@ Records were retrieved on 1 October 2026 through each tracker's API, with query 
 | `event_id` | integer identifier, stable within this release |
 | `discovered` | date the claim was first observed (YYYY-MM-DD) |
 | `victim` | cleaned victim name: HTML entities decoded, URL reduced to host, leak-site tags and tails such as "1 TB DATA LEAKED" removed |
-| `victim_raw` | name as published by the source |
 | `victim_truncated` | the leak site truncated the name ("acme-indus...") |
 | `victim_placeholder` | the post title does not name a victim ("FILES", "ARCHIVE6", "Views: 23"); the claim is kept |
 | `domain` | victim website domain; null when the source value is not a valid domain or is a third-party aggregator (e.g. zoominfo.com) |
 | `gang` | canonical group name (aliases merged; see `gang_aliases_manual.json`) |
-| `gang_raw` | group name as published |
 | `country` | ISO 3166-1 alpha-2 country of the victim |
 | `country_src` | origin of `country` (see below) |
 | `country_resolution` | for observed values: `unanimous`, or how a conflict between sources was resolved (`cctld`, `description`, `source_priority`) |
@@ -58,6 +58,8 @@ Records were retrieved on 1 October 2026 through each tracker's API, with query 
 | `sector` | one of 13 classes (ransomware.live taxonomy): Professional Services, Manufacturing, Technology, Healthcare, Retail & E-Commerce, Financial Services, Transportation, Education, Government & Defense, Agriculture and Food Production, Energy & Utilities, Hospitality, Other |
 | `sector_src`, `sector_resolution`, `sector_conflict`, `sector_candidates` | as for country |
 | `sources`, `n_sources` | trackers that reported the event |
+
+The internal files also hold `victim_raw` and `gang_raw`, the strings as posted by the trackers. They are not part of the public release.
 
 Enriched version only:
 
@@ -114,11 +116,13 @@ Same check on deduplication: wrong merges 1/100 random multi-name events (1.0%, 
 
 ## Licensing and terms of the sources
 
+- **This dataset**: licence TBD.
+
 - **RansomLook**: content released under CC BY 4.0; credit "RansomLook (ransomlook.io)".
 - **ransomware.live**: free for non-commercial and academic use with attribution ("Source: Ransomware.live"). Its terms forbid commercial use without written approval, redistribution of the data as an API, and **publishing the raw data**.
-- **ransomfeed.it**: terms to be confirmed with the maintainers before release.
+- **ransomfeed.it**: no machine-readable terms.
 
-> **Before public release**, obtain written confirmation from ransomware.live (and ransomfeed) that publishing this derived, event-level dataset is acceptable. If it is not, release only the RansomLook-derived fields plus the pipeline code, with which users can rebuild the dataset using their own API access.
+The release contains only derived records: harmonised, merged and enriched values. No raw tracker data is redistributed.
 
 This dataset is intended for **non-commercial research**. Cite all three sources.
 

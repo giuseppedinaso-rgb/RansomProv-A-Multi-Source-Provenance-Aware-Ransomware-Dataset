@@ -11,8 +11,8 @@ Each release contains:
 
 | file | in this repository | content |
 |---|---|---|
-| `events_observed.{json,csv}` | **not yet** | country and sector only when reported by a tracker |
-| `events_enriched.{json,csv}` | **not yet** | all values, including inferences, with the origin of each value (`*_src`) |
+| `events_observed.{json,csv}` | yes | country and sector only when reported by a tracker |
+| `events_enriched.{json,csv}` | yes | all values, including inferences, with the origin of each value (`*_src`) |
 | `README.md` | yes | datasheet: fields, construction, known limits |
 | `CHANGELOG.md` | yes | changes between versions |
 | `release_summary.json` | yes | counts and missing rates |
@@ -20,9 +20,11 @@ Each release contains:
 | `sector_crosswalk_naics_isic.csv` | yes | alignment of the 13 sector classes with NAICS 2022 and ISIC Rev. 4 |
 | `figures/` | yes | tracker overlap |
 
+Data licence: **TBD**.
+
 ## Public release
 
-The event files will be published upon publication of the paper, here and on Zenodo (with a DOI).
+The event files are published here and on Zenodo: [10.5281/zenodo.25655527](https://doi.org/10.5281/zenodo.25655527) (DOI of all versions). The release contains only derived records; no raw tracker data is included. Compared with the internal files of the pipeline, two columns are removed:
 
 | | internal file | public release |
 |---|---|---|

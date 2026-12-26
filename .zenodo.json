@@ -1,0 +1,35 @@
+{
+  "title": "RansomProv: A Multi-Source, Provenance-Aware Dataset of Ransomware Leak-Site Claims",
+  "upload_type": "dataset",
+  "description": "Harmonised ransomware leak-site claims (2018-2026) merged from ransomware.live, Ransomfeed and RansomLook, with per-value provenance for country and sector, the construction pipeline and a seven-task benchmark. Contains derived records only: raw tracker values are not redistributed. A claim is not a confirmed incident.",
+  "creators": [
+    {
+      "name": "Di Naso, Giuseppe",
+      "affiliation": "Scuola IMT Alti Studi Lucca; Scuola Superiore Sant'Anna",
+      "orcid": "0009-0005-0938-6960"
+    },
+    {
+      "name": "Simoni, Marco",
+      "affiliation": "Scuola Superiore Sant'Anna",
+      "orcid": "0009-0000-4170-503X"
+    },
+    {
+      "name": "Fontana, Aleksandar",
+      "affiliation": "Scuola Superiore Sant'Anna",
+      "orcid": "0009-0006-4042-4707"
+    },
+    {
+      "name": "Saracino, Andrea",
+      "affiliation": "Scuola Superiore Sant'Anna",
+      "orcid": "0000-0001-8149-9322"
+    }
+  ],
+  "keywords": [
+    "ransomware",
+    "cyber threat intelligence",
+    "leak sites",
+    "data provenance",
+    "benchmark"
+  ],
+  "license": "TBD"
+}
