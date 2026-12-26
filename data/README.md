@@ -20,7 +20,7 @@ Each release contains:
 | `sector_crosswalk_naics_isic.csv` | yes | alignment of the 13 sector classes with NAICS 2022 and ISIC Rev. 4 |
 | `figures/` | yes | tracker overlap |
 
-Data licence: **TBD**.
+Data licence: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/), see `LICENSE` in this folder. It covers the files in `data/` only; the code of the repository is under MIT (`../LICENSE`).
 
 ## Public release
 

@@ -1,0 +1,13 @@
+The data in this folder (data/) is licensed under the
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+
+Licence text: https://creativecommons.org/licenses/by-nc/4.0/
+Legal code:   https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+You may share and adapt the data for non-commercial purposes, with attribution.
+Cite the RansomProv dataset (DOI 10.5281/zenodo.25655527) and the three trackers
+it is derived from: ransomware.live, Ransomfeed and RansomLook. The terms of
+those trackers apply in any case (see data/README.md).
+
+The code in this repository is licensed separately under the MIT License
+(see ../LICENSE).

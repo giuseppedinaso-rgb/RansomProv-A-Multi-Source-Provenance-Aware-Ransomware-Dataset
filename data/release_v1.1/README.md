@@ -117,7 +117,7 @@ Same check on deduplication: wrong merges 1/100 random multi-name events (1.0%, 
 
 ## Licensing and terms of the sources
 
-- **This dataset**: licence TBD.
+- **This dataset**: [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). The pipeline code is under MIT; see the repository.
 
 - **RansomLook**: content released under CC BY 4.0; credit "RansomLook (ransomlook.io)".
 - **ransomware.live**: free for non-commercial and academic use with attribution ("Source: Ransomware.live"). Its terms forbid commercial use without written approval, redistribution of the data as an API, and **publishing the raw data**.

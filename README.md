@@ -94,4 +94,5 @@ The dataset contains names of organisations that ransomware groups published to 
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Data: licence TBD (see `data/README.md`); the terms of the three trackers apply in any case.
+- **Code** (all scripts and notebooks): MIT, see `LICENSE`.
+- **Data** (the files in `data/`): [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/), see `data/LICENSE`. The terms of the three trackers apply in any case.
