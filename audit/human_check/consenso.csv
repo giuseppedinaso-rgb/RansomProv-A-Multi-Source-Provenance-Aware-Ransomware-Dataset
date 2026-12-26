@@ -1,0 +1,22 @@
+case,attribute,value,victim,domain,label_A,label_B,label
+7,country,AR,ENVASES GROUP,,correct,wrong,correct
+9,country,RS,...,novohamburgo.rs,unsure,wrong,wrong
+14,country,UY,tuna.uy,tuna.uy,wrong,correct,correct
+15,sector,Other,International Game Technology has been hit by a cyberattack,,unsure,wrong,wrong
+17,sector,Technology,pureincubation.com,pureincubation.com,wrong,correct,correct
+18,sector,Financial Services,ugcorp.com,ugcorp.com,unsure,correct,correct
+20,sector,Manufacturing,nofeurope.com,nofeurope.com,wrong,correct,correct
+22,country,US,Williamson County,,unsure,correct,correct
+25,country,BR,brdigital.net.br,brdigital.net.br,unsure,correct,correct
+34,sector,Professional Services,SF Bay Data Entry,,unsure,correct,correct
+36,country,DE,hoffsuemmer.de,hoffsuemmer.de,unsure,correct,correct
+37,sector,Government & Defense,(SOLD)Indian military and government defense,,unsure,correct,correct
+38,sector,Technology,The Reddit,,wrong,correct,correct
+40,country,NE,...,skinnertrans.ne,unsure,wrong,wrong
+44,country,CO,Colombian Military PII + Firearms Permit Docs,,unsure,correct,correct
+49,sector,Healthcare,ikk-group.com,ikk-group.com,unsure,wrong,wrong
+52,country,DE,****ne*i***,pe.de,unsure,correct,correct
+63,country,US,inspecshawaii.com,inspecshawaii.com,unsure,correct,correct
+65,country,TH,(Thailand Intelligence Agency),smic.mi.th,unsure,correct,correct
+68,country,US,drhrlaw.com,drhrlaw.com,correct,unsure,correct
+72,sector,Retail & E-Commerce,minoas.gr,minoas.gr,wrong,unsure,wrong

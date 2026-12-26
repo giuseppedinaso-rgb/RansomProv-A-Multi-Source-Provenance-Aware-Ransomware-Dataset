@@ -1,0 +1,112 @@
+{
+  "n_cases": 72,
+  "inter_annotator": {
+    "agree_pct": 70.8,
+    "kappa": 0.511,
+    "disagreements": [
+      "7",
+      "9",
+      "14",
+      "15",
+      "17",
+      "18",
+      "20",
+      "22",
+      "25",
+      "34",
+      "36",
+      "37",
+      "38",
+      "40",
+      "44",
+      "49",
+      "52",
+      "63",
+      "65",
+      "68",
+      "72"
+    ],
+    "resolved_by_consensus": [
+      "7",
+      "9",
+      "14",
+      "15",
+      "17",
+      "18",
+      "20",
+      "22",
+      "25",
+      "34",
+      "36",
+      "37",
+      "38",
+      "40",
+      "44",
+      "49",
+      "52",
+      "63",
+      "65",
+      "68",
+      "72"
+    ]
+  },
+  "human_vs_agents": {
+    "n": 59,
+    "agree_pct": 96.6,
+    "kappa": 0.906,
+    "all_three_labels": {
+      "n": 72,
+      "agree_pct": 87.5,
+      "kappa": 0.749
+    },
+    "confusion_human_agent": {
+      "wrong|wrong": 13,
+      "correct|correct": 44,
+      "correct|wrong": 2
+    }
+  },
+  "human_precision": {
+    "n_decided": 63,
+    "correct": 49,
+    "unsure": 9,
+    "precision_pct": 77.8,
+    "ci95": [
+      66.1,
+      86.3
+    ]
+  },
+  "by_rule": {
+    "country: LLM description/domain": {
+      "n": 7,
+      "correct": 5
+    },
+    "country: ccTLD of domain": {
+      "n": 9,
+      "correct": 7
+    },
+    "country: country named in post": {
+      "n": 7,
+      "correct": 6
+    },
+    "country: same victim, other event": {
+      "n": 8,
+      "correct": 8
+    },
+    "country: victim site": {
+      "n": 9,
+      "correct": 8
+    },
+    "sector: LLM description/domain": {
+      "n": 7,
+      "correct": 4
+    },
+    "sector: LLM on site text": {
+      "n": 7,
+      "correct": 6
+    },
+    "sector: same victim, other event": {
+      "n": 9,
+      "correct": 5
+    }
+  }
+}

@@ -1,0 +1,73 @@
+case,attribute,value,victim,domain,discovered,gang,label,correct_value,evidence_url,note
+1,country,ZA,ELANDRETAIL.COM,elandretail.com,2022-12-22,clop,wrong,KR,https://www.elandretail.com/,Il sito ufficiale identifica Eland Retail come società coreana con sede a Seoul.
+2,country,AT,chipsaway.at,chipsaway.at,2022-02-09,lockbit3,correct,,https://www.chipsaway.at/impressum/,
+3,country,CH,Favoris Holding AG,favoris-ag.ch,2022-05-01,alphv,correct,,https://www.moneyhouse.ch/en/company/favoris-holding-ag-11115637751,"Registro societario: sede legale a Basilea, Svizzera."
+4,country,GB,Nexon Asia Pacific,,2022-12-09,nokoyawa,wrong,AU,https://eqtgroup.com/about/current-portfolio/nexon-asia-pacific,Nexon Asia Pacific è indicata come società australiana; la sede principale risulta a Sydney.
+5,country,US,bendixengineering,,2025-01-08,ransomwareblog,unsure,,,Il solo nome Bendix Engineering non consente di distinguere con certezza l'organizzazione.
+6,sector,Financial Services,45 MILLION MYPERTAMINA INDONESIA,,2022-11-10,bjorka,wrong,Energy & Utilities,https://onesolution.pertamina.com/Home/Index,"MyPertamina è un servizio di Pertamina per prodotti energetici e carburanti, non un'attività finanziaria."
+7,country,AR,ENVASES GROUP,,2021-12-26,conti,correct,,https://www.linkedin.com/company/envasesgroup,"La pagina LinkedIn dell'azienda riporta la sede centrale a Buenos Aires, Argentina."
+8,country,TH,lekise.com,lekise.com,2022-04-20,lockbit2,correct,,https://www.lekise.com/en/contact-us,Il sito ufficiale indica la sede principale in Thailandia.
+9,country,RS,...,novohamburgo.rs,2021-09-10,lockbit3,unsure,,,La vittima è indicata come '...' e il solo dominio non identifica l'organizzazione.
+10,sector,Retail & E-Commerce,mym.com.pe,mym.com.pe,2021-11-06,lockbit3,correct,,https://www.mym.com.pe/nosotros.html,L'azienda commercia ricambi e componenti; la classe include commercio all'ingrosso e al dettaglio.
+11,country,US,totalfire.biz,totalfire.biz,2021-11-29,lockbit2,correct,,https://totalfire.biz/contact-us/,"Il sito ufficiale indica la sede a Grand Rapids, Michigan, Stati Uniti."
+12,country,US,Pierce Sloan Kennedy & Early LLC,,2022-09-27,monte,correct,,https://www.piercesloan.com/,"Il sito ufficiale identifica lo studio legale a Charleston, South Carolina, Stati Uniti."
+13,country,IT,rintal.com,rintal.com,2022-04-26,lockbit3,correct,,https://www.rintal.com/contatti/,"Il sito ufficiale riporta la sede a Forlì, Italia."
+14,country,UY,tuna.uy,tuna.uy,2026-03-23,cipherforce,wrong,BR,https://tuna.uy/,Il sito ufficiale riporta Tuna Pagamentos Ltda e un CNPJ brasiliano; il dominio .uy non indica la sede principale.
+15,sector,Other,International Game Technology has been hit by a cyberattack,,2025-08-18,leaknet,unsure,,https://www.igt.com/explore-igt/about-igt,"IGT opera tra gaming digitale, software e apparecchiature di gioco: la classificazione può ricadere tra Technology e Other."
+16,sector,Government & Defense,Philippine Economic Zone Authority (PEZA),peza.gov.ph,2022-12-07,alphv,correct,,https://www.peza.gov.ph/about-peza,PEZA è un'agenzia governativa filippina.
+17,sector,Technology,pureincubation.com,pureincubation.com,2025-03-28,babukbjorka,wrong,Financial Services,https://pureincubation.com/about/,Pure Incubation si descrive come investment firm; il profilo LinkedIn la classifica nel venture capital e private equity.
+18,sector,Financial Services,ugcorp.com,ugcorp.com,2022-02-27,lockbit2,unsure,,,Non è stato possibile identificare in modo univoco l'organizzazione dal solo dominio.
+19,sector,Technology,Operation – “Enter Upon Them By The Gate” – Go-net – 0x05,,2025-09-03,toufan,unsure,,,"La descrizione sembra riferirsi a un'operazione o a un messaggio, non identifica una vittima organizzativa."
+20,sector,Manufacturing,nofeurope.com,nofeurope.com,2022-01-30,lockbit3,wrong,Retail & E-Commerce,https://nofeurope.com/,NOF Europe dichiara come attività principale la distribuzione dei prodotti del gruppo sul mercato europeo (ingrosso).
+21,country,JP,Japan Exchange Group,,2025-11-28,root,correct,,https://www.jpx.co.jp/english/corporate/about-jpx/profile/index.html,"Japan Exchange Group indica la sede principale a Tokyo, Giappone."
+22,country,US,Williamson County,,2025-11-28,qilin,unsure,,,Williamson County identifica più amministrazioni locali statunitensi; la specifica organizzazione non è distinguibile.
+23,country,CN,royole.com,royole.com,2022-01-30,lockbit3,correct,,https://www.linkedin.com/company/royole-corporation,"Il profilo aziendale riporta la sede a Shenzhen, Cina."
+24,country,US,Butler County Community College,,2022-01-14,vicesociety,correct,,https://www.msche.org/institution/0472/?pss=true,"La scheda dell'istituzione la colloca a Butler, Pennsylvania, Stati Uniti."
+25,country,BR,brdigital.net.br,brdigital.net.br,2025-05-12,jgroup,unsure,,,Il nome BR Digital può riferirsi a più operatori; non è stato possibile collegare con sufficiente certezza il dominio alla società individuata.
+26,country,CA,Leprohon (Image !),,2025-10-14,medusa,correct,,https://ca.linkedin.com/company/leprohon-inc-,"Il profilo aziendale indica la sede a Sherbrooke, Québec, Canada."
+27,sector,Financial Services,rttax.com,rttax.com,2022-01-30,lockbit3,wrong,Professional Services,https://find-and-update.company-information.service.gov.uk/company/15042173,"L'attività registrata riguarda contabilità e consulenza fiscale, non servizi finanziari come banca, assicurazione o investimento."
+28,country,DE,ekz.de,ekz.de,2022-06-01,lockbit3,correct,,https://www.ekz.de/impressum/c-486,"L'impressum identifica la società tedesca con sede a Reutlingen, Germania."
+29,country,US,yakimacoop.com,yakimacoop.com,2022-02-08,lockbit3,correct,,https://yakimacoop.com/,"Il sito ufficiale riporta l'indirizzo a Yakima, Washington, Stati Uniti."
+30,country,US,zurifurniture.com,zurifurniture.com,2024-04-19,dispossessor,correct,,https://www.zurifurniture.com/About-Us,"Il sito aziendale riporta sede e centro di distribuzione in Texas, Stati Uniti."
+31,country,GB,Medical Reports,,2025-12-19,kairos,unsure,,,Medical Reports è una denominazione generica e non identifica univocamente una specifica organizzazione.
+32,country,TZ,/ airtanzania.com,airtanzania.co.tz,2026-09-24,krybit,correct,,https://www.airtanzania.co.tz/about-us,"Air Tanzania è la compagnia aerea nazionale della Tanzania, con sede a Dar es Salaam."
+33,sector,Technology,cgm.com,cgm.com,2022-01-30,lockbit3,correct,,https://www.cgm.com/corp_en/company/business.html,L'attività principale di CompuGroup Medical è lo sviluppo di software e soluzioni IT per la sanità.
+34,sector,Professional Services,SF Bay Data Entry,,2026-08-12,crpx0,unsure,,,Non è stato possibile identificare in modo indipendente l'organizzazione SF Bay Data Entry.
+35,country,BR,more then,docol.com.br,2021-11-22,lv,correct,,https://www.docol.com.br/en/historia,Il dominio identifica Docol; il sito ufficiale ne documenta le origini e la sede in Brasile.
+36,country,DE,hoffsuemmer.de,hoffsuemmer.de,2022-02-04,lockbit3,unsure,,,"Il dominio suggerisce un'entità tedesca, ma non è stata reperita una fonte ammessa sufficiente a confermare la sede principale."
+37,sector,Government & Defense,(SOLD)Indian military and government defense,,2025-03-19,babukbjorka,unsure,,,La descrizione non identifica una specifica organizzazione o amministrazione.
+38,sector,Technology,The Reddit,,2023-06-18,alphv,wrong,Other,https://investor.redditinc.com/overview/,"Reddit è principalmente una piattaforma di comunità e contenuti/media, non un fornitore di software o servizi IT."
+39,country,BR,atlas.ind.br,atlas.ind.br,2022-01-30,lockbit3,correct,,https://www.dako.com.br/termos-e-condicoes-de-uso-de-site,"I termini ufficiali indicano che atlas.ind.br appartiene ad Atlas Indústria de Eletrodomésticos Ltda, con sede in Brasile."
+40,country,NE,...,skinnertrans.ne,2022-06-08,lockbit3,unsure,,,La vittima è indicata come '...' e non è identificabile dal solo dominio.
+41,country,AR,Official Portal of Argentina’s Ministry of Education,,2025-11-10,kazu,correct,,https://www.argentina.gob.ar/educacion,È il portale ufficiale del Ministero dell'Istruzione argentino.
+42,country,US,North America,,2026-08-10,wallstreet,unsure,,,"North America è una regione geografica, non una denominazione sufficiente per identificare una vittima."
+43,country,US,strix.com,strix.com,2022-02-19,lockbit3,wrong,IM,https://strix.com/,Il sito ufficiale di Strix Plc indica la sede principale nell'Isola di Man.
+44,country,CO,Colombian Military PII + Firearms Permit Docs,,2025-11-10,kazu,unsure,,,"La descrizione riguarda documenti attribuiti genericamente ai militari colombiani, senza identificare l'organizzazione vittima."
+45,country,TW,American Megatrends International,,2021-09-09,ransomexx,wrong,US,https://www.ami.com/about/,"Il sito ufficiale indica la sede centrale corporate in Georgia, USA; Taiwan compare tra le sedi/uffici locali, non come headquarters."
+46,sector,Professional Services,wpdn.net,wpdn.net,2021-11-02,lockbit2,unsure,,,Non è stato possibile confermare l'identità di WPDN e la sua attività tramite una fonte ammessa accessibile.
+47,sector,Manufacturing,caillau.com.br,caillau.com.br,2024-10-31,3am,correct,,https://www.caillau.com/,Caillau progetta e produce sistemi e componenti di assemblaggio: attività manifatturiera.
+48,country,US,St Vincent's Medical Center,,2023-10-27,noescape,correct,,https://www.mystvincents.org/contact-us,"Il sito ufficiale colloca St. Vincent's Medical Center a Bridgeport, Connecticut, Stati Uniti."
+49,sector,Healthcare,ikk-group.com,ikk-group.com,2022-03-13,lockbit3,unsure,,,Il dominio non ha consentito di identificare con certezza l'organizzazione IKK Group.
+50,sector,Government & Defense,(SIAK DUKCAPIL MINISTRY OF HOME AFFAIRS OF INDONESIA),dukcapil.kemendagri.go.id,2025-03-19,babukbjorka,correct,,https://dukcapil.kemendagri.go.id/,Dukcapil è la direzione generale del Ministero dell'Interno indonesiano.
+51,sector,Financial Services,consortiumlegal...,,2021-11-21,lockbit3,wrong,Professional Services,https://consortiumlegal.com/en/about-us/,Consortium Legal è uno studio legale che presta servizi di consulenza giuridica.
+52,country,DE,****ne*i***,pe.de,2026-02-03,cloak,unsure,,,Il nome della vittima è mascherato e non permette l'identificazione.
+53,country,US,PRESS RELEASE RE PSA,,2026-09-23,shinyhunters,unsure,,,La dicitura 'PRESS RELEASE RE PSA' non identifica un'organizzazione.
+54,country,US,"Backus, Meyer & Branch, LLP",,2022-03-07,everest,correct,,https://www.backusmeyer.com/,"Il sito ufficiale identifica Backus, Meyer & Branch come studio legale negli Stati Uniti."
+55,country,GR,ELTA Hellenic Post,,2022-05-04,vicesociety,correct,,https://www.elta-courier.gr/privacy_policy?lang=en,"La documentazione ufficiale identifica Hellenic Post S.A. e la sede ad Atene, Grecia."
+56,sector,Technology,Instituto Meteorológico Nacional and,racsa.go.cr,2022-04-20,conti,unsure,,https://www.racsa.go.cr/somos-racsa/,"La riga menziona sia l'Istituto meteorologico nazionale sia RACSA, operatore di telecomunicazioni: non è chiaro se il settore si riferisca a una o a entrambe le entità."
+57,sector,Professional Services,Moyes,moyesco.com,2025-12-02,qilin,correct,,https://www.linkedin.com/company/moyesco,Moyes si definisce società di advisory professionale per progetti nel settore energetico.
+58,sector,Technology,Aware,,2026-09-30,thegentlemen,unsure,,,"Aware è una denominazione generica e, senza dominio o ulteriori dettagli, non identifica con certezza la vittima."
+59,sector,Healthcare,Vercity,,2022-12-11,karakurt,wrong,Professional Services,https://www.vercity.com/services,"Vercity offre servizi di asset management e consulenza per infrastrutture, non prestazioni sanitarie."
+60,country,IL,DGM,,2026-01-01,bqtlock,unsure,,,DGM è una sigla troppo generica per identificare la specifica organizzazione.
+61,sector,Retail & E-Commerce,totalfire.biz,totalfire.biz,2021-11-29,lockbit3,wrong,Professional Services,https://totalfire.biz/about-us/,"Total Fire Protection fornisce servizi di progettazione, installazione e assistenza per sistemi antincendio; non è principalmente un rivenditore."
+62,country,US,Bradsby Group,bradsbygroup.com,2022-03-22,alphv,correct,,https://www.bradsbygroup.com/contact-us/,"Il sito ufficiale riporta l'indirizzo a Denver, Colorado, Stati Uniti."
+63,country,US,inspecshawaii.com,inspecshawaii.com,2022-09-14,lockbit3,unsure,,,Non è stato possibile verificare in modo affidabile l'identità della società associata al dominio.
+64,sector,Education,riverhead.net,riverhead.net,2021-12-26,lockbit3,correct,,https://www.riverhead.net/,Il sito identifica Riverhead Central School District e le sue scuole.
+65,country,TH,(Thailand Intelligence Agency),smic.mi.th,2025-03-20,babukbjorka,unsure,,,La denominazione tra parentesi e il dominio non sono bastati a verificare l'identità dell'agenzia specifica.
+66,sector,Government & Defense,City of Princeton,,2026-09-16,incransom,correct,,https://cityofprinceton.org/government/,Il sito ufficiale identifica un'amministrazione municipale (City Council e dipartimenti governativi).
+67,country,DK,vestas.com,vestas.com,2022-02-15,lockbit3,correct,,https://www.vestas.com/en/about/our-locations,"Vestas indica la sede principale ad Aarhus, Danimarca."
+68,country,US,drhrlaw.com,drhrlaw.com,2021-09-22,lockbit2,correct,,https://drhrlaw.com/,"Il sito ufficiale identifica uno studio legale con sede a Houston, Texas, Stati Uniti."
+69,country,VE,unexca.edu.ve,unexca.edu.ve,2022-08-18,blacktor,correct,,https://loeu.opsu.gob.ve/detalle-ieu/1729/,"La banca dati ufficiale venezuelana dell'istruzione identifica UNEXCA come università pubblica a Caracas, Venezuela."
+70,sector,Education,kelseyschooldivision.ca,kelseyschooldivision.ca,2025-12-29,ransomwareblog,correct,,https://kelseyschooldivision.ca/,"Il sito ufficiale identifica Kelsey School Division, un'autorità scolastica in Manitoba, Canada."
+71,country,BR,planitox.com.br,planitox.com.br,2021-10-12,lockbit3,correct,,https://www.linkedin.com/company/planitox,"Il profilo aziendale riporta la sede a Campinas, São Paulo, Brasile."
+72,sector,Retail & E-Commerce,minoas.gr,minoas.gr,2025-04-02,akira,wrong,Other,https://minoas.gr/wp-content/uploads/2024/05/KAT-00099.pdf,"Minoas è una casa editrice greca; l'attività editoriale rientra in Other (media), non nel commercio al dettaglio."

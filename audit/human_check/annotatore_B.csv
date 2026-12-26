@@ -1,0 +1,73 @@
+case,attribute,value,victim,domain,discovered,gang,label,correct_value,evidence_url,note
+1,country,ZA,ELANDRETAIL.COM,elandretail.com,2022-12-22,clop,wrong,KR,https://www.elandretail.com,"E-Land Retail è una catena retail sudcoreana (E-Land Group), non sudafricana."
+2,country,AT,chipsaway.at,chipsaway.at,2022-02-09,lockbit3,correct,,https://www.chipsaway.at,Filiale austriaca con sito proprio (.at).
+3,country,CH,Favoris Holding AG,favoris-ag.ch,2022-05-01,alphv,correct,,https://www.favoris-ag.ch,Società svizzera (AG) con dominio .ch.
+4,country,GB,Nexon Asia Pacific,,2022-12-09,nokoyawa,wrong,AU,https://www.nexon.com.au,"Nexon Asia Pacific ha sede principale a Sydney, Australia (non GB)."
+5,country,US,bendixengineering,,2025-01-08,ransomwareblog,unsure,,,Nome generico senza dominio; da verificare se corrisponde a Bendix Engineering Inc. (US) o omonimi.
+6,sector,Financial Services,45 MILLION MYPERTAMINA INDONESIA,,2022-11-10,bjorka,wrong,Energy & Utilities,https://mypertamina.id,"MyPertamina è la piattaforma di Pertamina, compagnia petrolifera ed energetica statale indonesiana."
+7,country,AR,ENVASES GROUP,,2021-12-26,conti,wrong,MX,https://www.envases.com,"Envases Group (Envases Universales) ha sede principale in Messico, non in Argentina."
+8,country,TH,lekise.com,lekise.com,2022-04-20,lockbit2,correct,,https://www.lekise.com,LeKise Group è un'azienda thailandese di illuminazione.
+9,country,RS,...,novohamburgo.rs,2021-09-10,lockbit3,wrong,BR,https://www.novohamburgo.rs.gov.br,"Novo Hamburgo è un comune nello stato del Rio Grande do Sul (RS), Brasile; dominio troncato da .rs.gov.br."
+10,sector,Retail & E-Commerce,mym.com.pe,mym.com.pe,2021-11-06,lockbit3,correct,,https://www.mym.com.pe,"M&M Repuestos y Servicios S.A., commercio al dettaglio e all'ingrosso di ricambi auto in Perù."
+11,country,US,totalfire.biz,totalfire.biz,2021-11-29,lockbit2,correct,,https://www.totalfire.biz,Azienda statunitense di protezione antincendio.
+12,country,US,Pierce Sloan Kennedy & Early LLC,,2022-09-27,monte,correct,,https://www.piercesloan.com,"Studio legale statunitense con sede a Charleston, South Carolina."
+13,country,IT,rintal.com,rintal.com,2022-04-26,lockbit3,correct,,https://www.rintal.com,"Rintal S.p.A., azienda italiana con sede a Forlì (FC)."
+14,country,UY,tuna.uy,tuna.uy,2026-03-23,cipherforce,correct,,https://tuna.uy,Dominio nazionale uruguaiano (.uy).
+15,sector,Other,International Game Technology has been hit by a cyberattack,,2025-08-18,leaknet,wrong,Technology,https://www.igt.com,International Game Technology sviluppa software e sistemi tecnologici per lotterie e gaming (non Other).
+16,sector,Government & Defense,Philippine Economic Zone Authority (PEZA),peza.gov.ph,2022-12-07,alphv,correct,,https://www.peza.gov.ph,Agenzia governativa filippina (.gov.ph).
+17,sector,Technology,pureincubation.com,pureincubation.com,2025-03-28,babukbjorka,correct,,https://www.pureincubation.com,Pure Incubation sviluppa e incuba piattaforme tecnologiche e dati B2B.
+18,sector,Financial Services,ugcorp.com,ugcorp.com,2022-02-27,lockbit2,correct,,https://www.ugcorp.com,United Guaranty Corporation è una compagnia di assicurazione ipotecaria (Financial Services).
+19,sector,Technology,Operation – “Enter Upon Them By The Gate” – Go-net – 0x05,,2025-09-03,toufan,unsure,,,"Titolo di operazione hacktivista senza dominio; organizzazione ""Go-net"" non identificabile con certezza."
+20,sector,Manufacturing,nofeurope.com,nofeurope.com,2022-01-30,lockbit3,correct,,https://www.nofeurope.com,"NOF Europe è la filiale europea di NOF Corporation, azienda manifatturiera chimica."
+21,country,JP,Japan Exchange Group,,2025-11-28,root,correct,,https://www.jpx.co.jp/english/,"Japan Exchange Group (JPX) ha sede a Tokyo, Giappone."
+22,country,US,Williamson County,,2025-11-28,qilin,correct,,https://www.wilcotx.gov,"Contea degli Stati Uniti (es. Williamson County, TX/TN)."
+23,country,CN,royole.com,royole.com,2022-01-30,lockbit3,correct,,https://www.royole.com,"Royole Corporation ha sede principale a Shenzhen, Cina."
+24,country,US,Butler County Community College,,2022-01-14,vicesociety,correct,,https://www.bc3.edu,"College pubblico con sede in Pennsylvania, Stati Uniti."
+25,country,BR,brdigital.net.br,brdigital.net.br,2025-05-12,jgroup,correct,,https://www.brdigital.net.br,Operatore telecomunicazioni brasiliano (.net.br).
+26,country,CA,Leprohon (Image !),,2025-10-14,medusa,correct,,https://www.leprohon.com,"Leprohon è un'azienda canadese (HVAC/ingegneria meccanica) con sede a Sherbrooke, Québec."
+27,sector,Financial Services,rttax.com,rttax.com,2022-01-30,lockbit3,wrong,Professional Services,https://rttax.com,RT Tax offre servizi di consulenza e rimborso fiscale (contabilità/consulenza -> Professional Services).
+28,country,DE,ekz.de,ekz.de,2022-06-01,lockbit3,correct,,https://www.ekz.de,"ekz.bibliotheksservice GmbH, sede a Reutlingen, Germania (.de)."
+29,country,US,yakimacoop.com,yakimacoop.com,2022-02-08,lockbit3,correct,,https://www.yakimacoop.com,"Cooperativa con sede a Yakima, Washington, Stati Uniti."
+30,country,US,zurifurniture.com,zurifurniture.com,2024-04-19,dispossessor,correct,,https://www.zurifurniture.com,"Zuri Furniture ha sede a Dallas, Texas, Stati Uniti."
+31,country,GB,Medical Reports,,2025-12-19,kairos,unsure,,,"""Medical Reports"" indica la tipologia di dati violati, non un'organizzazione identificabile."
+32,country,TZ,/ airtanzania.com,airtanzania.co.tz,2026-09-24,krybit,correct,,https://www.airtanzania.co.tz,Air Tanzania è la compagnia di bandiera della Tanzania (.co.tz).
+33,sector,Technology,cgm.com,cgm.com,2022-01-30,lockbit3,correct,,https://www.cgm.com,CompuGroup Medical sviluppa software e soluzioni IT per la sanità (Technology).
+34,sector,Professional Services,SF Bay Data Entry,,2026-08-12,crpx0,correct,,,Servizio di data entry e back-office B2B (Professional Services); dominio assente nel record.
+35,country,BR,more then,docol.com.br,2021-11-22,lv,correct,,https://www.docol.com.br,"Docol è un'azienda manifatturiera brasiliana con sede a Joinville, SC (.com.br)."
+36,country,DE,hoffsuemmer.de,hoffsuemmer.de,2022-02-04,lockbit3,correct,,https://www.hoffsuemmer.de,Hoffsümmer GmbH ha sede in Germania (.de).
+37,sector,Government & Defense,(SOLD)Indian military and government defense,,2025-03-19,babukbjorka,correct,,https://www.mod.gov.in,Riferimento esplicito a difesa e apparato militare/governativo indiano.
+38,sector,Technology,The Reddit,,2023-06-18,alphv,correct,,https://www.redditinc.com,Reddit Inc. è una piattaforma web/social network tecnologica.
+39,country,BR,atlas.ind.br,atlas.ind.br,2022-01-30,lockbit3,correct,,https://www.atlas.ind.br,"Atlas Eletrodomésticos, azienda manifatturiera brasiliana (.ind.br)."
+40,country,NE,...,skinnertrans.ne,2022-06-08,lockbit3,wrong,US,https://www.skinnertransfer.com,"Dominio troncato da skinnertrans.net (Skinner Transfer Corp., azienda di autotrasporti USA in Wisconsin), non Niger (NE)."
+41,country,AR,Official Portal of Argentina’s Ministry of Education,,2025-11-10,kazu,correct,,https://www.argentina.gob.ar/educacion,Ministero dell'Istruzione della Repubblica Argentina.
+42,country,US,North America,,2026-08-10,wallstreet,unsure,,,"""North America"" indica un'area geografica generica, non un'organizzazione identificabile."
+43,country,US,strix.com,strix.com,2022-02-19,lockbit3,wrong,IM,https://www.strix.com,"Strix Group Plc ha sede principale a Ronaldsway, Isola di Man (IM), non negli Stati Uniti."
+44,country,CO,Colombian Military PII + Firearms Permit Docs,,2025-11-10,kazu,correct,,https://www.mindefensa.gov.co,Dati delle forze armate/difesa della Colombia (CO).
+45,country,TW,American Megatrends International,,2021-09-09,ransomexx,wrong,US,https://www.ami.com,"American Megatrends International (AMI) ha sede principale a Duluth, Georgia, Stati Uniti (non Taiwan)."
+46,sector,Professional Services,wpdn.net,wpdn.net,2021-11-02,lockbit2,unsure,,https://www.wpdn.net,Dominio wpdn.net da verificare su fonte ufficiale per confermare l'attività principale.
+47,sector,Manufacturing,caillau.com.br,caillau.com.br,2024-10-31,3am,correct,,https://www.caillau.com.br,Caillau produce fascette e sistemi di fissaggio industriali (Manufacturing).
+48,country,US,St Vincent's Medical Center,,2023-10-27,noescape,correct,,https://stvincents.org,"Ospedale statunitense (Bridgeport, CT / US)."
+49,sector,Healthcare,ikk-group.com,ikk-group.com,2022-03-13,lockbit3,wrong,Manufacturing,https://www.ikk-group.com,IKK Group (Isam Khairi Kabbani Group) è un conglomerato saudita attivo in costruzioni e materiali edili (non l'assicurazione sanitaria tedesca IKK).
+50,sector,Government & Defense,(SIAK DUKCAPIL MINISTRY OF HOME AFFAIRS OF INDONESIA),dukcapil.kemendagri.go.id,2025-03-19,babukbjorka,correct,,https://dukcapil.kemendagri.go.id,Direzione generale del Ministero dell'Interno indonesiano (.go.id).
+51,sector,Financial Services,consortiumlegal...,,2021-11-21,lockbit3,wrong,Professional Services,https://consortiumlegal.com,Consortium Legal è uno studio legale centroamericano (studi legali -> Professional Services).
+52,country,DE,****ne*i***,pe.de,2026-02-03,cloak,correct,,https://www.pe.de,"PE Automotive GmbH & Co. KG, azienda tedesca con sede a Wuppertal (.de)."
+53,country,US,PRESS RELEASE RE PSA,,2026-09-23,shinyhunters,unsure,,,"""PRESS RELEASE RE PSA"" è il titolo di un comunicato, non un'organizzazione identificabile."
+54,country,US,"Backus, Meyer & Branch, LLP",,2022-03-07,everest,correct,,https://www.backusmeyer.com,"Studio legale statunitense con sede a Manchester, New Hampshire."
+55,country,GR,ELTA Hellenic Post,,2022-05-04,vicesociety,correct,,https://www.elta.gr,Poste nazionali della Grecia (ELTA).
+56,sector,Technology,Instituto Meteorológico Nacional and,racsa.go.cr,2022-04-20,conti,unsure,,https://www.racsa.go.cr,Record misto: combina Instituto Meteorológico Nacional (Government & Defense) e il dominio racsa.go.cr (telecomunicazioni/Technology).
+57,sector,Professional Services,Moyes,moyesco.com,2025-12-02,qilin,correct,,https://www.moyesco.com,Moyes & Co. è una società di consulenza nel settore energetico (Professional Services).
+58,sector,Technology,Aware,,2026-09-30,thegentlemen,unsure,,,Nome ambiguo senza dominio (es. Aware Inc. software biometrico vs Aware Super fondo pensione).
+59,sector,Healthcare,Vercity,,2022-12-11,karakurt,wrong,Professional Services,https://www.vercity.com,Vercity fornisce servizi di gestione e consulenza per infrastrutture PPP (non è un ospedale/clinica -> Professional Services).
+60,country,IL,DGM,,2026-01-01,bqtlock,unsure,,,"Acronimo ""DGM"" senza dominio; organizzazione non identificabile univocamente."
+61,sector,Retail & E-Commerce,totalfire.biz,totalfire.biz,2021-11-29,lockbit3,wrong,Professional Services,https://www.totalfire.biz,"Total Fire Protection offre servizi di installazione, ispezione e manutenzione antincendio (non commercio retail/e-commerce)."
+62,country,US,Bradsby Group,bradsbygroup.com,2022-03-22,alphv,correct,,https://www.bradsbygroup.com,"Società di recruiting statunitense con sede a Denver, Colorado."
+63,country,US,inspecshawaii.com,inspecshawaii.com,2022-09-14,lockbit3,correct,,https://www.inspecshawaii.com,"Azienda con sede alle Hawaii, Stati Uniti."
+64,sector,Education,riverhead.net,riverhead.net,2021-12-26,lockbit3,correct,,https://www.riverhead.net,"Distretto scolastico pubblico (Riverhead Central School District, NY)."
+65,country,TH,(Thailand Intelligence Agency),smic.mi.th,2025-03-20,babukbjorka,correct,,https://www.mi.th,Ente militare/intelligence della Thailandia (.mi.th).
+66,sector,Government & Defense,City of Princeton,,2026-09-16,incransom,correct,,https://www.princetontx.gov,Amministrazione comunale (comuni -> Government & Defense).
+67,country,DK,vestas.com,vestas.com,2022-02-15,lockbit3,correct,,https://www.vestas.com,"Vestas Wind Systems A/S ha sede principale ad Aarhus, Danimarca."
+68,country,US,drhrlaw.com,drhrlaw.com,2021-09-22,lockbit2,unsure,,https://www.drhrlaw.com,Dominio drhrlaw.com da verificare sul sito ufficiale per confermare la sede.
+69,country,VE,unexca.edu.ve,unexca.edu.ve,2022-08-18,blacktor,correct,,https://www.unexca.edu.ve,"Universidad Nacional Experimental de la Gran Caracas, Venezuela (.edu.ve)."
+70,sector,Education,kelseyschooldivision.ca,kelseyschooldivision.ca,2025-12-29,ransomwareblog,correct,,https://www.kelseyschooldivision.ca,Distretto scolastico canadese in Manitoba (Education).
+71,country,BR,planitox.com.br,planitox.com.br,2021-10-12,lockbit3,correct,,https://www.planitox.com.br,"Società brasiliana con sede a Campinas, SP (.com.br)."
+72,sector,Retail & E-Commerce,minoas.gr,minoas.gr,2025-04-02,akira,unsure,,https://www.minoas.gr,Dominio minoas.gr da verificare su fonte ufficiale per confermare l'attività principale.

@@ -1,0 +1,297 @@
+[
+  {
+    "rule": "ccTLD of domain",
+    "attribute": "country",
+    "src": "cctld",
+    "values_produced": 109,
+    "share_of_missing_filled_pct": 1.2,
+    "automatic": {
+      "n": 7607,
+      "precision": 99.3,
+      "ci95": [
+        99.0,
+        99.4
+      ]
+    },
+    "audit_llm": {
+      "sampled": 30,
+      "decided": 29,
+      "unsure": 1,
+      "correct": 24,
+      "precision": 82.8,
+      "ci95": [
+        65.5,
+        92.4
+      ]
+    },
+    "human_check": {
+      "sampled": 9,
+      "decided": 9,
+      "correct": 7
+    }
+  },
+  {
+    "rule": "country named in post",
+    "attribute": "country",
+    "src": "description",
+    "values_produced": 296,
+    "share_of_missing_filled_pct": 3.2,
+    "automatic": {
+      "n": 6470,
+      "precision": 95.4,
+      "ci95": [
+        94.9,
+        95.9
+      ]
+    },
+    "audit_llm": {
+      "sampled": 30,
+      "decided": 25,
+      "unsure": 5,
+      "correct": 22,
+      "precision": 88.0,
+      "ci95": [
+        70.0,
+        95.8
+      ]
+    },
+    "human_check": {
+      "sampled": 9,
+      "decided": 7,
+      "correct": 6
+    }
+  },
+  {
+    "rule": "victim site (archive.org)",
+    "attribute": "country",
+    "src": "site_archive",
+    "values_produced": 541,
+    "share_of_missing_filled_pct": 5.8,
+    "automatic": {
+      "n": 272,
+      "precision": 96.0,
+      "ci95": [
+        92.9,
+        97.7
+      ]
+    },
+    "audit_llm": {
+      "sampled": 30,
+      "decided": 30,
+      "unsure": 0,
+      "correct": 28,
+      "precision": 93.3,
+      "ci95": [
+        78.7,
+        98.2
+      ]
+    },
+    "human_check": {
+      "sampled": 9,
+      "decided": 9,
+      "correct": 8
+    }
+  },
+  {
+    "rule": "victim site (live, not in Table 3)",
+    "attribute": "country",
+    "src": "site_live",
+    "values_produced": 137,
+    "share_of_missing_filled_pct": 1.5,
+    "automatic": {
+      "n": 35,
+      "precision": 94.3,
+      "ci95": [
+        81.4,
+        98.4
+      ]
+    },
+    "audit_llm": {
+      "sampled": 30,
+      "decided": 29,
+      "unsure": 1,
+      "correct": 25,
+      "precision": 86.2,
+      "ci95": [
+        69.4,
+        94.5
+      ]
+    },
+    "human_check": null
+  },
+  {
+    "rule": "LLM, description/domain",
+    "attribute": "country",
+    "src": "llm_knowledge",
+    "values_produced": 834,
+    "share_of_missing_filled_pct": 9.0,
+    "automatic": {
+      "name+desc": {
+        "n": 250,
+        "precision": 93.2,
+        "ci95": [
+          89.4,
+          95.7
+        ]
+      },
+      "name+domain": {
+        "n": 135,
+        "precision": 90.4,
+        "ci95": [
+          84.2,
+          94.3
+        ]
+      }
+    },
+    "audit_llm": {
+      "sampled": 30,
+      "decided": 23,
+      "unsure": 7,
+      "correct": 21,
+      "precision": 91.3,
+      "ci95": [
+        73.2,
+        97.6
+      ]
+    },
+    "human_check": {
+      "sampled": 9,
+      "decided": 7,
+      "correct": 5
+    }
+  },
+  {
+    "rule": "same victim, other event",
+    "attribute": "country",
+    "src": "inherited_victim",
+    "values_produced": 2313,
+    "share_of_missing_filled_pct": 24.9,
+    "automatic": {
+      "n": 5233,
+      "precision": 82.7,
+      "ci95": [
+        81.6,
+        83.7
+      ]
+    },
+    "audit_llm": {
+      "sampled": 30,
+      "decided": 28,
+      "unsure": 2,
+      "correct": 26,
+      "precision": 92.9,
+      "ci95": [
+        77.4,
+        98.0
+      ]
+    },
+    "human_check": {
+      "sampled": 9,
+      "decided": 8,
+      "correct": 8
+    }
+  },
+  {
+    "rule": "LLM on site text",
+    "attribute": "sector",
+    "src": "site_llm",
+    "values_produced": 289,
+    "share_of_missing_filled_pct": 5.2,
+    "automatic": {
+      "n": 164,
+      "precision": 82.3,
+      "ci95": [
+        75.8,
+        87.4
+      ]
+    },
+    "audit_llm": {
+      "sampled": 30,
+      "decided": 27,
+      "unsure": 3,
+      "correct": 23,
+      "precision": 85.2,
+      "ci95": [
+        67.5,
+        94.1
+      ]
+    },
+    "human_check": {
+      "sampled": 9,
+      "decided": 7,
+      "correct": 6
+    }
+  },
+  {
+    "rule": "LLM, description/domain",
+    "attribute": "sector",
+    "src": "llm_knowledge",
+    "values_produced": 585,
+    "share_of_missing_filled_pct": 10.5,
+    "automatic": {
+      "name+desc": {
+        "n": 188,
+        "precision": 76.1,
+        "ci95": [
+          69.5,
+          81.6
+        ]
+      },
+      "name+domain": {
+        "n": 144,
+        "precision": 65.3,
+        "ci95": [
+          57.2,
+          72.6
+        ]
+      }
+    },
+    "audit_llm": {
+      "sampled": 30,
+      "decided": 17,
+      "unsure": 13,
+      "correct": 11,
+      "precision": 64.7,
+      "ci95": [
+        41.3,
+        82.7
+      ]
+    },
+    "human_check": {
+      "sampled": 9,
+      "decided": 7,
+      "correct": 4
+    }
+  },
+  {
+    "rule": "same victim, other event",
+    "attribute": "sector",
+    "src": "inherited_victim",
+    "values_produced": 2831,
+    "share_of_missing_filled_pct": 50.7,
+    "automatic": {
+      "n": 6297,
+      "precision": 63.8,
+      "ci95": [
+        62.6,
+        64.9
+      ]
+    },
+    "audit_llm": {
+      "sampled": 30,
+      "decided": 28,
+      "unsure": 2,
+      "correct": 16,
+      "precision": 57.1,
+      "ci95": [
+        39.1,
+        73.5
+      ]
+    },
+    "human_check": {
+      "sampled": 9,
+      "decided": 9,
+      "correct": 5
+    }
+  }
+]

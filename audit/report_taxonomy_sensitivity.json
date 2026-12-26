@@ -1,0 +1,165 @@
+{
+  "n": {
+    "ransomlive_label": 30134,
+    "ransomfeed_label_crosswalked": 24558,
+    "both_trackers_rl_label": 22894,
+    "both_trackers_rf_label": 22894,
+    "agreement_only": 13661,
+    "merged_observed": 31798,
+    "enriched": 35503
+  },
+  "agreement_rate_pct": 59.7,
+  "distribution_pct": {
+    "ransomlive_label": {
+      "Professional Services": 19.8,
+      "Manufacturing": 18.5,
+      "Technology": 13.1,
+      "Healthcare": 8.8,
+      "Retail & E-Commerce": 7.3,
+      "Financial Services": 5.9,
+      "Transportation": 4.7,
+      "Education": 4.6,
+      "Government & Defense": 4.4,
+      "Agriculture and Food Production": 4.4,
+      "Energy & Utilities": 3.2,
+      "Hospitality": 2.8,
+      "Other": 2.5
+    },
+    "ransomfeed_label_crosswalked": {
+      "Manufacturing": 23.2,
+      "Professional Services": 18.6,
+      "Technology": 12.4,
+      "Healthcare": 9.1,
+      "Financial Services": 6.2,
+      "Retail & E-Commerce": 5.8,
+      "Transportation": 4.4,
+      "Agriculture and Food Production": 4.3,
+      "Education": 4.1,
+      "Hospitality": 3.9,
+      "Energy & Utilities": 3.4,
+      "Government & Defense": 2.9,
+      "Other": 1.5
+    },
+    "both_trackers_rl_label": {
+      "Professional Services": 20.4,
+      "Manufacturing": 18.9,
+      "Technology": 12.8,
+      "Healthcare": 9.0,
+      "Retail & E-Commerce": 7.3,
+      "Financial Services": 5.7,
+      "Transportation": 4.8,
+      "Education": 4.5,
+      "Agriculture and Food Production": 4.4,
+      "Government & Defense": 3.8,
+      "Energy & Utilities": 3.1,
+      "Hospitality": 2.9,
+      "Other": 2.3
+    },
+    "both_trackers_rf_label": {
+      "Manufacturing": 23.4,
+      "Professional Services": 18.7,
+      "Technology": 12.2,
+      "Healthcare": 9.2,
+      "Financial Services": 6.1,
+      "Retail & E-Commerce": 5.7,
+      "Transportation": 4.4,
+      "Agriculture and Food Production": 4.3,
+      "Education": 4.2,
+      "Hospitality": 3.9,
+      "Energy & Utilities": 3.4,
+      "Government & Defense": 2.9,
+      "Other": 1.5
+    },
+    "agreement_only": {
+      "Manufacturing": 21.8,
+      "Professional Services": 17.6,
+      "Technology": 12.7,
+      "Healthcare": 12.0,
+      "Financial Services": 6.6,
+      "Education": 6.0,
+      "Transportation": 5.1,
+      "Agriculture and Food Production": 4.4,
+      "Government & Defense": 3.8,
+      "Retail & E-Commerce": 3.6,
+      "Hospitality": 3.1,
+      "Energy & Utilities": 3.0,
+      "Other": 0.3
+    },
+    "merged_observed": {
+      "Professional Services": 19.7,
+      "Manufacturing": 18.6,
+      "Technology": 13.2,
+      "Healthcare": 8.8,
+      "Retail & E-Commerce": 7.3,
+      "Financial Services": 6.0,
+      "Transportation": 4.7,
+      "Education": 4.5,
+      "Government & Defense": 4.3,
+      "Agriculture and Food Production": 4.3,
+      "Energy & Utilities": 3.2,
+      "Hospitality": 2.9,
+      "Other": 2.5
+    },
+    "enriched": {
+      "Professional Services": 19.9,
+      "Manufacturing": 18.5,
+      "Technology": 13.1,
+      "Healthcare": 8.5,
+      "Retail & E-Commerce": 7.4,
+      "Financial Services": 6.1,
+      "Transportation": 4.6,
+      "Government & Defense": 4.5,
+      "Education": 4.3,
+      "Agriculture and Food Production": 4.3,
+      "Energy & Utilities": 3.1,
+      "Hospitality": 2.9,
+      "Other": 2.6
+    }
+  },
+  "max_abs_diff_vs_merged_observed_pts": {
+    "ransomlive_label": 0.1,
+    "ransomfeed_label_crosswalked": 4.6,
+    "both_trackers_rl_label": 0.7,
+    "both_trackers_rf_label": 4.8,
+    "agreement_only": 3.7,
+    "merged_observed": 0.0,
+    "enriched": 0.3
+  },
+  "top3": {
+    "ransomlive_label": [
+      "Professional Services",
+      "Manufacturing",
+      "Technology"
+    ],
+    "ransomfeed_label_crosswalked": [
+      "Manufacturing",
+      "Professional Services",
+      "Technology"
+    ],
+    "both_trackers_rl_label": [
+      "Professional Services",
+      "Manufacturing",
+      "Technology"
+    ],
+    "both_trackers_rf_label": [
+      "Manufacturing",
+      "Professional Services",
+      "Technology"
+    ],
+    "agreement_only": [
+      "Manufacturing",
+      "Professional Services",
+      "Technology"
+    ],
+    "merged_observed": [
+      "Professional Services",
+      "Manufacturing",
+      "Technology"
+    ],
+    "enriched": [
+      "Professional Services",
+      "Manufacturing",
+      "Technology"
+    ]
+  }
+}

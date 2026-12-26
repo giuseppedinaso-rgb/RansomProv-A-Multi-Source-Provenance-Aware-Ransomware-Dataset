@@ -1,0 +1,73 @@
+case,row,event_id,attribute,value,rule,src,label_ai,note_ai
+1,145,30562,country,ZA,country: LLM description/domain,llm_knowledge,wrong,KR
+2,39,33364,country,AT,"country: same victim, other event",inherited_victim,correct,"ChipsAway Austria, car repair, +43 phone"
+3,9,34617,country,CH,country: ccTLD of domain,cctld,correct,"Favoris AG, Swiss staffing/payrolling company"
+4,121,30729,country,GB,country: country named in post,description,wrong,AU
+5,180,35761,country,US,"country: same victim, other event",inherited_victim,unsure,No company 'Bendix Engineering' identifiable (not Bendix CVS)
+6,129,34851,sector,Financial Services,sector: LLM description/domain,llm_knowledge,wrong,Energy & Utilities
+7,19,28351,country,AR,"country: same victim, other event",inherited_victim,wrong,MX
+8,162,29239,country,TH,country: victim site,site_archive,correct,"Lekise Lighting, Thai lighting manufacturer"
+9,217,32913,country,RS,country: ccTLD of domain,cctld,wrong,BR
+10,200,33564,sector,Retail & E-Commerce,"sector: same victim, other event",inherited_victim,correct,M&M Peru imports and sells heavy fleet parts (wholesale)
+11,63,28061,country,US,country: victim site,site_archive,correct,"Total Fire Protection, Grand Rapids, Michigan"
+12,128,34795,country,US,country: country named in post,description,correct,"Law firm in Charleston, South Carolina"
+13,164,33491,country,IT,country: victim site,site_archive,correct,"Rintal staircase manufacturer, Italy"
+14,115,36795,country,UY,country: ccTLD of domain,cctld,wrong,BR
+15,188,36393,sector,Other,sector: LLM description/domain,llm_knowledge,unsure,IGT gaming/lottery technology: between Technology and Other
+16,133,34878,sector,Government & Defense,sector: LLM on site text,site_llm,correct,"PEZA, Philippine government agency"
+17,153,35835,sector,Technology,"sector: same victim, other event",inherited_victim,unsure,Lead generation/B2B data holding firm; between Technology and Professional Services
+18,45,28733,sector,Financial Services,sector: LLM on site text,site_llm,correct,"United Guaranty, mortgage insurance (Arch MI)"
+19,232,36461,sector,Technology,sector: LLM description/domain,llm_knowledge,correct,"Go-net, Israeli internet/network provider (Toufan targets Israel)"
+20,205,33280,sector,Manufacturing,sector: LLM on site text,site_llm,correct,"NOF Europe, chemicals manufacturer (NOF Corp subsidiary)"
+21,186,36578,country,JP,country: country named in post,description,correct,"Japan Exchange Group, Tokyo"
+22,233,36574,country,US,"country: same victim, other event",inherited_victim,correct,Williamson County - US county government
+23,157,33470,country,CN,country: LLM description/domain,llm_knowledge,correct,"Royole Corporation, Shenzhen, China"
+24,65,28630,country,US,country: LLM description/domain,llm_knowledge,correct,"Butler County Community College, Pennsylvania (or Kansas), both US"
+25,131,36223,country,BR,"country: same victim, other event",inherited_victim,correct,Brazilian .net.br internet provider
+26,117,32326,country,CA,country: country named in post,description,correct,"Leprohon inc., HVAC-R company in Quebec (Sherbrooke, Granby...)"
+27,119,33557,sector,Financial Services,"sector: same victim, other event",inherited_victim,wrong,Professional Services
+28,64,34376,country,DE,"country: same victim, other event",inherited_victim,correct,"EKZ library services, Reutlingen, Germany"
+29,132,33079,country,US,country: victim site,site_archive,correct,"Yakima Cooperative Association, Yakima WA"
+30,88,31367,country,US,country: LLM description/domain,llm_knowledge,correct,"Zuri Furniture HQ Lewisville/Dallas, Texas"
+31,178,36671,country,GB,country: LLM description/domain,llm_knowledge,unsure,"Generic name 'Medical Reports', organisation not identifiable"
+32,185,37316,country,TZ,country: ccTLD of domain,cctld,correct,"Air Tanzania, national airline of Tanzania"
+33,238,33623,sector,Technology,"sector: same victim, other event",inherited_victim,correct,"CompuGroup Medical, healthcare software vendor"
+34,32,37183,sector,Professional Services,sector: LLM description/domain,llm_knowledge,unsure,SF Bay Data Entry not identifiable
+35,143,33436,country,BR,country: ccTLD of domain,cctld,correct,"Docol, sanitary fittings maker, Joinville, Brazil"
+36,42,32850,country,DE,"country: same victim, other event",inherited_victim,correct,"Gebr. Hoffsümmer Spezialpapier, Düren, Germany"
+37,87,35918,sector,Government & Defense,sector: LLM description/domain,llm_knowledge,correct,Indian military/government defence data
+38,203,34950,sector,Technology,sector: LLM description/domain,llm_knowledge,correct,"Reddit, social platform/tech company"
+39,84,33406,country,BR,"country: same victim, other event",inherited_victim,correct,"Atlas (atlas.ind.br), Brazilian stove manufacturer"
+40,252,33680,country,NE,country: ccTLD of domain,cctld,wrong,US
+41,105,36624,country,AR,country: country named in post,description,correct,Argentina Ministry of Education
+42,46,37215,country,US,country: LLM description/domain,llm_knowledge,unsure,Victim 'North America' not identifiable
+43,196,34009,country,US,country: victim site,site_archive,wrong,IM
+44,101,36622,country,CO,country: country named in post,description,correct,Colombian military data
+45,147,27387,country,TW,country: LLM description/domain,llm_knowledge,wrong,US
+46,126,28307,sector,Professional Services,sector: LLM on site text,site_llm,correct,"Williams, Porter, Day & Neville law firm, Wyoming"
+47,244,35368,sector,Manufacturing,"sector: same victim, other event",inherited_victim,correct,"Caillau Brasil, automotive hose clamp manufacturer"
+48,182,35044,country,US,country: LLM description/domain,llm_knowledge,unsure,"Several St Vincent's Medical Centers (US: Bridgeport, Jacksonville; also Australia); not identifiable"
+49,79,34138,sector,Healthcare,"sector: same victim, other event",inherited_victim,wrong,Manufacturing
+50,109,35946,sector,Government & Defense,"sector: same victim, other event",inherited_victim,correct,"Dukcapil, Directorate General of Population, Indonesian Ministry of Home Affairs"
+51,202,33449,sector,Financial Services,"sector: same victim, other event",inherited_victim,wrong,Professional Services
+52,68,36777,country,DE,country: ccTLD of domain,cctld,correct,"pe.de = PE Automotive, commercial vehicle parts, Bremen, Germany"
+53,201,37317,country,US,country: country named in post,description,unsure,'PRESS RELEASE RE PSA' not identifiable
+54,122,29106,country,US,country: LLM description/domain,llm_knowledge,correct,"Law firm in Manchester, New Hampshire"
+55,236,29541,country,GR,country: country named in post,description,correct,"ELTA Hellenic Post, Greek national postal service"
+56,230,34392,sector,Technology,sector: LLM on site text,site_llm,correct,"RACSA (racsa.go.cr), Costa Rica state telecom/ISP"
+57,55,19191,sector,Professional Services,sector: LLM on site text,site_llm,correct,"Moyes & Co., oil & gas energy consulting firm, Dallas"
+58,181,37249,sector,Technology,sector: LLM description/domain,llm_knowledge,unsure,"Generic name 'Aware'; possibly Aware Inc. (biometrics software, MA) but not confirmable"
+59,37,30712,sector,Healthcare,sector: LLM description/domain,llm_knowledge,wrong,Professional Services
+60,168,36720,country,IL,country: country named in post,description,unsure,'DGM' generic acronym; Israeli organisation not identifiable
+61,48,33375,sector,Retail & E-Commerce,"sector: same victim, other event",inherited_victim,wrong,Manufacturing
+62,191,34214,country,US,country: victim site,site_archive,correct,"Bradsby Group staffing, Denver CO"
+63,173,30039,country,US,country: victim site,site_archive,correct,"INSPECS Hawaii, Honolulu, US"
+64,96,33625,sector,Education,sector: LLM on site text,site_llm,correct,"Riverhead Central School District, New York"
+65,227,35885,country,TH,country: ccTLD of domain,cctld,correct,smic.mi.th - Thai military (.mi.th) domain
+66,47,37346,sector,Government & Defense,sector: LLM description/domain,llm_knowledge,correct,"City of Princeton, Texas municipal government"
+67,176,33762,country,DK,country: victim site,site_archive,correct,"Vestas HQ Aarhus, Denmark"
+68,94,27135,country,US,country: victim site,site_archive,correct,"DRHR Law, business litigation firm, Houston"
+69,110,34744,country,VE,country: ccTLD of domain,cctld,correct,"UNEXCA, Universidad Nacional Experimental de la Gran Caracas, Venezuela"
+70,207,36657,sector,Education,sector: LLM on site text,site_llm,correct,"Kelsey School Division, Manitoba school division"
+71,112,33277,country,BR,"country: same victim, other event",inherited_victim,correct,"Planitox, toxicology consulting, Campinas SP, Brazil"
+72,41,1599,sector,Retail & E-Commerce,sector: LLM on site text,site_llm,wrong,Other

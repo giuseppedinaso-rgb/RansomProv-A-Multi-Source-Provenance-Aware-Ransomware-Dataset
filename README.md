@@ -26,7 +26,7 @@ All results in the paper use **v1.0**. v1.1 applies the findings of the audit; s
 | `build_sector_crosswalk.py`, `sector_crosswalk.json` | stage 2: map Ransomfeed's 175 sector labels to the 13 ransomware.live classes |
 | `normalize.py`, `ransomlook_clean.py`, `gang_aliases_manual.json` | normalisation of countries, victim names, domains and group names |
 | `stage3_unify.py` | stage 3: one record per row, ISO countries, canonical groups, victim keys |
-| `stage4_events.py` | stage 4: record linkage into events (union-find on group + victim key within a time window), conflict resolution, deterministic rules |
+| `stage4_events.py` | stage 4: record linkage into events, conflict resolution, deterministic rules. Victims: union-find on name and domain keys within each group, without dates. Events: Ransomfeed and ransomware.live records, in date order, start a new event when more than `EVENT_WINDOW` days pass since the previous record (chaining, so an event can span more than the window). Each RansomLook post joins the event of the same victim and group with the nearest date, with no distance limit; only posts without such an event form their own events (SUPPLEMENTARY §14.3) |
 | `site_enrich.py`, `site_sector.py`, `stage5c_merge_site.py` | stage 5c–5d: country from the last archive.org snapshot before the claim; sector from the page text with a local LLM |
 | `llm_knowledge.py`, `llm_knowledge_evaluate.py`, `llm_knowledge_policy.json`, `stage5e_merge_knowledge.py` | stage 5e: country and sector from model knowledge, thresholds selected only on post-cutoff claims |
 | `make_release.py` | builds the observed and enriched releases |
@@ -66,6 +66,8 @@ python llm_knowledge.py validate && python llm_knowledge_evaluate.py && python l
 python stage5e_merge_knowledge.py
 RELEASE_DIR=release_v1.1 python make_release.py
 ```
+
+To update the dataset, run the same commands again. The fetch scripts download all records up to the current date; they do not update the previous download incrementally. Without the LLM server, only stages 1–4 run, and you get the events with observed attributes only. The precision values in `data/` were measured on v1.0 and v1.1. On new data, run `validate_rules.py` and the `validate` steps again before you use the enriched attributes.
 
 The current code produces v1.1. v1.0 used a 3-day window and the earlier versions of `normalize.py`, `ransomlook_clean.py` and `stage4_events.py`; the differences are listed in the v1.1 changelog.
 
