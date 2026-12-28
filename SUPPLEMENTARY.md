@@ -818,7 +818,5 @@ Limit: stricter thresholds move labels to the manual group. The table cannot tel
 
 | conflicts decided by | Ransomfeed right | ransomware.live right |
 |---|---|---|
-| ccTLD of the domain | 316/410 (77.1%) | 116/414 (28.0%) |
-| country named in the post | 258/419 (61.6%) | 170/420 (40.5%) |
-
-Counts are those recorded in `stage4_events.py` (function `resolve_country`) when the rule was chosen. They differ slightly from the final v1.0 counts (400 and 417 events).
+| ccTLD of the domain | 304/399 (76.2%) | 102/400 (25.5%) |
+| country named in the post | 257/417 (61.6%) | 166/417 (39.8%) |
